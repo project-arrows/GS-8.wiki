@@ -1,10 +1,10 @@
 ### **プロジェクト概要**  
-[[コンセプト|Concept]] 
+[[コンセプト|Concept]]  
 [チームについて]()  
 
 ***
 ### **構成要素**  
-[構造](https://help.github.com/en/articles/documenting-your-project-with-wikis)  
+[構造]()  
 [バス電装]()  
 [ミッション電装]()  
 [地上系]()
